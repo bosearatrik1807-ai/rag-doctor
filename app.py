@@ -1,10 +1,10 @@
 
 from fastapi import FastAPI
 from pydantic import BaseModel
-from ragdoctor.rag_doctor import diagnose
+from rag_doctor import diagnose
 from pydantic import BaseModel
 from typing import List
-from ragdoctor.evaluator import evaluate_retrieval
+from evaluator import evaluate_retrieval
 
 class EvaluationRequest(BaseModel):
     retrieved: List[str]
